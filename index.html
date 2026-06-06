@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NestFind — Real Estate Pakistan</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- NAV -->
+<nav>
+  <div class="logo">Nest<span>Find</span></div>
+  <ul>
+    <li><a href="#">Buy</a></li>
+    <li><a href="#">Rent</a></li>
+    <li><a href="#">Sell</a></li>
+    <li><a href="#">Agents</a></li>
+    <li><a href="#" class="nav-cta">List Property</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <p class="hero-label">Premium Real Estate Pakistan</p>
+    <h1>Find Your Perfect Home in Pakistan</h1>
+    <p>Curated listings across DHA, Bahria, Clifton & top neighbourhoods — from modern apartments to luxurious villas.</p>
+    <div class="hero-stats">
+      <div>
+        <span class="stat-num">4,200+</span>
+        <span class="stat-label">Active Listings</span>
+      </div>
+      <div>
+        <span class="stat-num">98%</span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+      <div>
+        <span class="stat-num">12yr</span>
+        <span class="stat-label">In Market</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-grid">
+    <div class="hero-img"></div>
+    <div class="hero-img"></div>
+    <div class="hero-img"></div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<section class="search-section">
+  <div class="search-tabs">
+    <button class="tab active" onclick="setTab(this)">Buy</button>
+    <button class="tab" onclick="setTab(this)">Rent</button>
+    <button class="tab" onclick="setTab(this)">Commercial</button>
+    <button class="tab" onclick="setTab(this)">New Projects</button>
+  </div>
+  <div class="search-bar">
+    <div class="search-field">
+      <span class="field-label">Location</span>
+      <input type="text" placeholder="Lahore, Karachi, Islamabad..." />
+    </div>
+    <div class="search-field">
+      <span class="field-label">Property Type</span>
+      <select>
+        <option>Any Type</option>
+        <option>Apartment</option>
+        <option>House</option>
+        <option>Villa</option>
+        <option>Studio</option>
+        <option>Penthouse</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <span class="field-label">Price Range</span>
+      <select>
+        <option>Any Price</option>
+        <option>Under 50 Lakh</option>
+        <option>50 Lakh – 1 Crore</option>
+        <option>1 Cr – 3 Cr</option>
+        <option>3 Cr+</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <span class="field-label">Bedrooms</span>
+      <select>
+        <option>Any</option>
+        <option>Studio</option>
+        <option>1+ Bed</option>
+        <option>2+ Beds</option>
+        <option>3+ Beds</option>
+        <option>5+ Beds</option>
+      </select>
+    </div>
+    <button class="search-btn">Search →</button>
+  </div>
+</section>
+
+<!-- FEATURED PROPERTIES -->
+<section class="section">
+  <div class="section-head">
+    <div>
+      <p class="section-label">Hand-Picked</p>
+      <h2 class="section-title">Featured Properties</h2>
+    </div>
+    <a href="#" class="view-all">View all listings →</a>
+  </div>
+  <div class="property-grid">
+    <div class="prop-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80')">
+        <span class="card-badge sale">For Sale</span>
+        <button class="card-fav" onclick="toggleFav(this)">♡</button>
+      </div>
+      <div class="card-body">
+        <div class="card-price">PKR 3.85 Cr <span>/ est. 1.8L/mo</span></div>
+        <div class="card-title">Luxury Villa with Pool & Lawn</div>
+        <div class="card-loc">DHA Phase 6, Lahore</div>
+        <hr class="card-divider">
+        <div class="card-specs">
+          <div class="spec"><span class="spec-icon">🛏</span> 5 Beds</div>
+          <div class="spec"><span class="spec-icon">🚿</span> 4 Baths</div>
+          <div class="spec"><span class="spec-icon">📐</span> 12 Marla</div>
+        </div>
+      </div>
+    </div>
+    <div class="prop-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&q=80')">
+        <span class="card-badge">For Rent</span>
+        <button class="card-fav" onclick="toggleFav(this)">♡</button>
+      </div>
+      <div class="card-body">
+        <div class="card-price">PKR 95,000 <span>/ month</span></div>
+        <div class="card-title">Modern 3-Bed Apartment</div>
+        <div class="card-loc">Gulshan-e-Iqbal Block 16, Karachi</div>
+        <hr class="card-divider">
+        <div class="card-specs">
+          <div class="spec"><span class="spec-icon">🛏</span> 3 Beds</div>
+          <div class="spec"><span class="spec-icon">🚿</span> 3 Baths</div>
+          <div class="spec"><span class="spec-icon">📐</span> 1,450 sqft</div>
+        </div>
+      </div>
+    </div>
+    <div class="prop-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80')">
+        <span class="card-badge sale">For Sale</span>
+        <button class="card-fav" onclick="toggleFav(this)">♡</button>
+      </div>
+      <div class="card-body">
+        <div class="card-price">PKR 2.15 Cr <span>/ est. 95,000/mo</span></div>
+        <div class="card-title">Beautiful Family Home with Garden</div>
+        <div class="card-loc">Bahria Town Phase 8, Islamabad</div>
+        <hr class="card-divider">
+        <div class="card-specs">
+          <div class="spec"><span class="spec-icon">🛏</span> 4 Beds</div>
+          <div class="spec"><span class="spec-icon">🚿</span> 3 Baths</div>
+          <div class="spec"><span class="spec-icon">📐</span> 8 Marla</div>
+        </div>
+      </div>
+    </div>
+    <!-- More cards can be added similarly -->
+  </div>
+</section>
+
+<!-- AGENTS -->
+<section class="agents-section">
+  <div>
+    <p class="section-label">Our Expert Team</p>
+    <h2 class="section-title">Meet the Agents</h2>
+  </div>
+  <div class="agents-grid">
+    <div class="agent-card">
+      <div class="agent-avatar" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&q=80')"></div>
+      <div class="agent-name">Ayesha Siddiqui</div>
+      <div class="agent-role">Senior Broker - Lahore</div>
+      <div class="agent-stats">
+        <div class="agent-stat">
+          <span class="agent-stat-num">142</span>
+          <span class="agent-stat-label">Sold</span>
+        </div>
+        <div class="agent-stat">
+          <span class="agent-stat-num">4.9★</span>
+          <span class="agent-stat-label">Rating</span>
+        </div>
+      </div>
+      <button class="agent-contact">Contact</button>
+    </div>
+    <!-- Other agents remain similar -->
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo">Nest<span>Find</span></div>
+  <p>© 2026 NestFind Pakistan. All rights reserved.</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
